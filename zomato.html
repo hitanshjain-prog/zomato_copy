@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato - Discover Food</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero {
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)),
+                url('./Images/heroSectionBackground.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .zomato-logo {
+            font-size: clamp(55px, 8vw, 88px);
+            font-weight: 800;
+            font-style: italic;
+            letter-spacing: -5px;
+        }
+    </style>
+</head>
+
+<body class="m-0 p-0">
+
+    <!-- HERO SECTION -->
+    <section class="hero relative min-h-[295px] h-[295px] w-full text-white">
+
+        <!-- NAVBAR -->
+        <nav class="absolute top-0 left-0 w-full px-6 md:px-14 py-2
+                    flex items-center justify-between z-10">
+
+            <!-- Left Navigation -->
+            <a href="#" class="text-sm font-semibold hover:text-gray-300">
+                Get the App
+            </a>
+
+            <!-- Right Navigation -->
+            <div class="hidden md:flex items-center gap-5 text-xs font-medium">
+                <a href="#" class="hover:text-gray-300">
+                    Investor Relations
+                </a>
+
+                <a href="#" class="hover:text-gray-300">
+                    Add Restaurants
+                </a>
+
+                <a href="#" class="hover:text-gray-300">
+                    Login
+                </a>
+
+                <a href="#" class="hover:text-gray-300">
+                    Sign Up
+                </a>
+            </div>
+
+        </nav>
+
+
+        <!-- CENTER CONTENT -->
+        <div class="absolute inset-0 flex flex-col items-center
+                    justify-center text-center px-4 pt-3">
+
+            <!-- ZOMATO LOGO -->
+            <h1 class="zomato-logo leading-none mb-4">
+                zomato
+            </h1>
+
+            <!-- TAGLINE -->
+            <p class="text-lg sm:text-xl md:text-[22px] font-medium mb-5">
+                Discover the best food & drinks in Pune
+            </p>
+
+
+            <!-- SEARCH BAR -->
+            <div class="w-full max-w-[400px] bg-white rounded-lg
+                        flex items-center h-[39px] overflow-hidden
+                        shadow-lg text-gray-600">
+
+                <!-- LOCATION -->
+                <div class="flex items-center gap-2 px-3
+                            w-[40%] h-full border-r border-gray-300">
+<select class="bg-white text-gray-700 focus:outline-none" id="location">
+                        <option>Pune</option>
+                        <option>Bangalore</option>
+                        <option>Hyderabad</option>
+                    </select>
+                    <span class="text-red-500 text-base">📍</span>
+                </div>
+
+
+                <!-- SEARCH INPUT -->
+                <div class="flex items-center gap-2 px-3 flex-1 h-full">
+
+                    <span class="text-red-400 text-base">⌕</span>
+
+                    <input
+                        type="text"
+                        placeholder="Search for a restaurant, cuisine or a dish"
+                        class="w-full outline-none text-[10px]
+                               text-gray-700 placeholder-gray-400"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- MAIN CONTENT -->
+<main class="max-w-[790px] mx-auto px-4 md:px-0"
+      style="font-family: 'Inter', sans-serif;">
+
+    <!-- CATEGORY SECTION -->
+    <section class="pt-8">
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+
+            <!-- ORDER ONLINE -->
+            <div class="cursor-pointer">
+                <img
+                    src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-[118px] object-cover"
+                    alt="Order Online">
+
+                <div class="p-1">
+                    <h3 class="font-semibold text-[15px]">Order Online</h3>
+                    <p class="text-[10px] text-gray-600 mt-1">
+                        Stay home and order to your doorstep
+                    </p>
+                </div>
+            </div>
+
+            <!-- DINING -->
+            <div class="cursor-pointer">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-[118px] object-cover"
+                    alt="Dining">
+
+                <div class="p-1">
+                    <h3 class="font-semibold text-[15px]">Dining</h3>
+                    <p class="text-[10px] text-gray-600 mt-1">
+                        Visit amazing restaurants and cafes
+                    </p>
+                </div>
+            </div>
+
+            <!-- NIGHTLIFE -->
+            <div class="cursor-pointer">
+                <img
+                    src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-[118px] object-cover"
+                    alt="Nightlife">
+
+                <div class="p-1">
+                    <h3 class="font-semibold text-[15px]">
+                        Nightlife and Clubs
+                    </h3>
+                    <p class="text-[10px] text-gray-600 mt-1">
+                        Spend leisure time enjoying the nightlife of Pune
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TAKEAWAY -->
+        <div class="flex justify-center mt-4">
+
+            <div class="w-full sm:w-[190px] cursor-pointer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-[118px] object-cover"
+                    alt="Takeaway">
+
+                <div class="p-1">
+                    <h3 class="font-semibold text-[15px]">
+                        Takeaway Services
+                    </h3>
+                    <p class="text-[10px] text-gray-600 mt-1">
+                        We ensure timely delivery to our customers
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- COLLECTIONS SECTION -->
+    <section class="mt-12">
+
+        <div class="flex justify-between items-end mb-7">
+
+            <div>
+                <h2 class="text-2xl font-bold">Collections</h2>
+
+                <p class="text-xs mt-1 text-gray-700">
+                    Explore curated lists of top restaurants, cafes, pubs in Pune based on trends
+                </p>
+            </div>
+
+            <a href="#"
+               class="hidden sm:block text-[10px] text-[#e85b70]">
+                All collections in Pune
+            </a>
+
+        </div>
+
+
+        <!-- COLLECTION CARDS -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+
+            <!-- CARD 1 -->
+            <div class="relative h-[220px] rounded-xl overflow-hidden cursor-pointer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-full object-cover"
+                    alt="Live Cricket Screening">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-3 left-2 text-white">
+                    <h3 class="text-[10px] font-bold">
+                        Live Cricket Screening
+                    </h3>
+                    <p class="text-[10px]">56 places</p>
+                </div>
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="relative h-[220px] rounded-xl overflow-hidden cursor-pointer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-full object-cover"
+                    alt="Koregaon Park Specials">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-3 left-2 text-white">
+                    <h3 class="text-[10px] font-bold">
+                        Koregaon Park Specials
+                    </h3>
+                    <p class="text-[10px]">12 places</p>
+                </div>
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="relative h-[220px] rounded-xl overflow-hidden cursor-pointer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-full object-cover"
+                    alt="New Restaurants">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-3 left-2 text-white">
+                    <h3 class="text-[10px] font-bold">
+                        Newly Opened Restaurants
+                    </h3>
+                    <p class="text-[10px]">36 places</p>
+                </div>
+            </div>
+
+
+            <!-- CARD 4 -->
+            <div class="relative h-[220px] rounded-xl overflow-hidden cursor-pointer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=600&q=85"
+                    class="w-full h-full object-cover"
+                    alt="Trending Pubs">
+
+                <div class="absolute inset-0 bg-gradient-to-t
+                            from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-3 left-2 text-white">
+                    <h3 class="text-[10px] font-bold">
+                        Trending Pubs Near Me
+                    </h3>
+                    <p class="text-[10px]">16 places</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- GET THE ZOMATO APP -->
+    <section class="mt-10 mb-10 bg-white">
+
+        <div class="flex flex-col sm:flex-row items-center
+                    justify-center gap-7 px-5 py-5">
+
+            <!-- PHONE IMAGE -->
+            <div class="flex justify-center">
+                <img
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=85"
+                    alt="Zomato App"
+                    class="w-[190px] h-[225px] object-contain rounded-xl">
+            </div>
+
+
+            <!-- APP DETAILS -->
+            <div class="flex-1 w-full">
+
+                <h2 class="text-2xl font-semibold mb-3">
+                    Get the Zomato App
+                </h2>
+
+                <p class="text-[11px] text-gray-500 mb-4">
+                    We will send you a link, open it and download the app now
+                </p>
+
+                <!-- RADIO OPTIONS -->
+                <div class="flex gap-4 mb-3 text-xs">
+
+                    <label class="flex items-center gap-1">
+                        <input type="radio" name="contact"
+                               checked class="accent-[#e84d67]">
+                        Email
+                    </label>
+
+                    <label class="flex items-center gap-1">
+                        <input type="radio" name="contact"
+                               class="accent-[#e84d67]">
+                        Phone
+                    </label>
+
+                </div>
+
+                <!-- INPUT -->
+                <div class="flex gap-2 mb-3">
+
+                    <input
+                        type="email"
+                        placeholder="Email"
+                        class="border border-gray-400 rounded-lg
+                               px-3 py-2 w-full text-xs outline-none">
+
+                    <button
+                        class="bg-[#e84d67] text-white rounded-lg
+                               px-4 text-xs whitespace-nowrap">
+                        Share App Link
+                    </button>
+
+                </div>
+
+                <p class="text-[10px] text-gray-500 mb-2">
+                    Download app from
+                </p>
+
+                <div class="flex gap-2">
+
+                    <a href="https://www.apple.com/app-store/"
+                       class="bg-[#172e40] text-white px-3 py-2
+                              rounded-md text-[10px]">
+                         App Store
+                    </a>
+
+                    <a href="https://play.google.com/store/apps/details?id=com.application.zomato"
+                       class="bg-[#172e40] text-white px-3 py-2
+                              rounded-md text-[10px]">
+                        ▶ Google Play
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EXPLORE OPTIONS NEAR ME -->
+    <section class="mb-9">
+
+        <h2 class="text-2xl font-bold mb-1">
+            Explore Options Near Me
+        </h2>
+
+        <p class="text-[11px] text-gray-600 mb-6">
+            Explore the restaurants and cuisines across various cities under our service
+        </p>
+
+
+        <!-- DROPDOWN 1 -->
+        <div class="border border-gray-300 rounded-lg mb-3 bg-white">
+
+            <button onclick="toggleAccordion(this)"
+                    class="w-full flex justify-between items-center
+                           px-4 py-3 text-left text-xs font-medium">
+
+                Popular Cuisines Near Me
+                <span class="text-xl">⌄</span>
+
+            </button>
+
+            <div class="hidden px-4 pb-4 text-xs text-gray-500">
+                <div class="flex flex-wrap gap-4">
+                    <a href="#">Pizza</a>
+                    <a href="#">Burger</a>
+                    <a href="#">North Indian</a>
+                    <a href="#">Chinese</a>
+                    <a href="#">South Indian</a>
+                    <a href="#">Italian</a>
+                    <a href="#">Biryani</a>
+                    <a href="#">Desserts</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- DROPDOWN 2 -->
+        <div class="border border-gray-300 rounded-lg mb-3 bg-white">
+
+            <button onclick="toggleAccordion(this)"
+                    class="w-full flex justify-between items-center
+                           px-4 py-3 text-left text-xs font-medium">
+
+                Popular Restaurants Near Me
+                <span class="text-xl">⌄</span>
+
+            </button>
+
+            <div class="hidden px-4 pb-4 text-xs text-gray-500">
+                <div class="flex flex-wrap gap-4">
+                    <a href="#">Restaurants in Pune</a>
+                    <a href="#">Restaurants in Koregaon Park</a>
+                    <a href="#">Restaurants in Viman Nagar</a>
+                    <a href="#">Restaurants in Baner</a>
+                    <a href="#">Restaurants in Hinjewadi</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- DROPDOWN 3 -->
+        <div class="border border-gray-300 rounded-lg mb-3 bg-white">
+
+            <button onclick="toggleAccordion(this)"
+                    class="w-full flex justify-between items-center
+                           px-4 py-3 text-left text-xs font-medium">
+
+                Cities We Deliver To
+                <span class="text-xl">⌄</span>
+
+            </button>
+
+            <div class="hidden px-4 pb-4 text-xs text-gray-500">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <a href="#">Pune</a>
+                    <a href="#">Mumbai</a>
+                    <a href="#">Delhi</a>
+                    <a href="#">Bangalore</a>
+                    <a href="#">Hyderabad</a>
+                    <a href="#">Chennai</a>
+                    <a href="#">Kolkata</a>
+                    <a href="#">Ahmedabad</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gray-300 pt-5 pb-8 text-center">
+
+        <p class="text-[10px] text-gray-500">
+            2008-2023 © Zomato™ Ltd. All rights reserved.
+        </p>
+
+    </footer>
+
+</main>
+
+
+<!-- ACCORDION JAVASCRIPT -->
+<script>
+    function toggleAccordion(button) {
+
+        const content = button.nextElementSibling;
+        const arrow = button.querySelector('span');
+
+        content.classList.toggle('hidden');
+
+        arrow.textContent = content.classList.contains('hidden')
+            ? '⌄'
+            : '⌃';
+    }
+</script>
+
+</body>
+</html>
+
+</body>
+</html># zomato_copy
